@@ -3,7 +3,7 @@
 A simple Tic Tac Toe game built using React.
 
 ## 🚀 Live Demo
-https://your-vercel-link.vercel.app
+https://tic-tac-toe-react-rosy-nu.vercel.app/
 
 ## 🛠 Tech Stack
 - React
